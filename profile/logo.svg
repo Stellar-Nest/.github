@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7B3FE4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#08B5E4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#08B5E4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7B3FE4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0D4FF;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#7B3FE4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="248" fill="url(#grad1)" filter="url(#shadow)"/>
+
+  <!-- Outer ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+
+  <!-- House base -->
+  <g transform="translate(256, 270)">
+    <!-- Roof / Nest shape - triangular with curved edges -->
+    <path d="M-110, -20 L0, -120 L110, -20" fill="none" stroke="url(#starGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Nest curves on roof -->
+    <path d="M-95, -25 Q-50, -90 0, -105" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0, -105 Q50, -90 95, -25" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- House body -->
+    <rect x="-80" y="-20" width="160" height="120" rx="8" fill="none" stroke="url(#starGrad)" stroke-width="8" stroke-linejoin="round"/>
+
+    <!-- Door -->
+    <rect x="-20" y="40" width="40" height="60" rx="4" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="5"/>
+
+    <!-- Window left -->
+    <rect x="-62" y="5" width="32" height="28" rx="4" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+    <line x1="-62" y1="19" x2="-30" y2="19" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+    <line x1="-46" y1="5" x2="-46" y2="33" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+
+    <!-- Window right -->
+    <rect x="30" y="5" width="32" height="28" rx="4" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="4"/>
+    <line x1="30" y1="19" x2="62" y2="19" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+    <line x1="46" y1="5" x2="46" y2="33" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+
+    <!-- Chimney -->
+    <rect x="55" y="-95" width="20" height="50" rx="3" fill="none" stroke="url(#starGrad)" stroke-width="6"/>
+  </g>
+
+  <!-- Stellar star integrated at the peak -->
+  <g transform="translate(256, 150)">
+    <!-- 4-point star (Stellar-inspired) -->
+    <path d="M0,-38 L8,-8 L38,0 L8,8 L0,38 L-8,8 L-38,0 L-8,-8 Z" fill="url(#starGrad)" opacity="0.95"/>
+    <!-- Inner star detail -->
+    <path d="M0,-20 L5,-5 L20,0 L5,5 L0,20 L-5,5 L-20,0 L-5,-5 Z" fill="url(#grad1)" opacity="0.6"/>
+  </g>
+
+  <!-- Chart line going up (real estate growth) -->
+  <g transform="translate(256, 270)">
+    <polyline points="-60,95 -30,80 0,85 30,55 60,30"
+              fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <!-- Small dots on the chart line -->
+    <circle cx="-60" cy="95" r="3" fill="#4ADE80" opacity="0.8"/>
+    <circle cx="-30" cy="80" r="3" fill="#4ADE80" opacity="0.8"/>
+    <circle cx="0" cy="85" r="3" fill="#4ADE80" opacity="0.8"/>
+    <circle cx="30" cy="55" r="3" fill="#4ADE80" opacity="0.8"/>
+    <circle cx="60" cy="30" r="3" fill="#4ADE80" opacity="0.8"/>
+  </g>
+</svg>

@@ -1,8 +1,12 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Stellar-Nest-blueviolet?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellanest" />
+  <img src="logo.svg" width="200" alt="Stellanest Logo" />
 </p>
 
 <h1 align="center">Stellanest</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stellar-Nest-blueviolet?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellanest" />
+</p>
 
 <p align="center">
   <strong>Decentralized real estate index trading on Stellar</strong><br/>
